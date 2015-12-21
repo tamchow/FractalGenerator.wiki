@@ -1,16 +1,16 @@
 <html>
 <head>
-    A <b>Java</b> fractal generator (currently UI-silent, with configuration through a file),
-    that implements display of custom functions,
-    with constant declaration processing, in Mandelbrot, Newton and Julia modes, and an experimental IFS render system.
+A <b>Java</b> fractal generator (currently UI-silent, with configuration through a file),
+that implements display of custom functions,
+with constant declaration processing, in Mandelbrot, Newton and Julia modes, and an experimental IFS render system.
 
-    There are also Buddhabrot techniques ( naive algorithm ) for each of the above.
-    <br>
-    There are 19 different colouring schemes, 10 have linear interpolation, 4 have Catmull-Rom Spline interpolation and 2 which directly render in grayscale for emphasis on inner regions. The final is distance estimation based black-and-white coloring, which is slow and has the same limitations as Newton mode as it uses the same mathematics (symbolic differentiation) backend.
+There are also Buddhabrot techniques ( naive algorithm ) for each of the above.<br>
+There are 19 different colouring schemes, 10 have linear interpolation, 4 have Catmull-Rom Spline interpolation and 2 which directly render in grayscale for emphasis on inner regions. The final is distance estimation based black-and-white coloring, which is slow and has the same limitations as Newton mode as it uses the same mathematics (symbolic differentiation) backend.
 
 Degrees of functions are auto-calculated for use in calculating the renormalized iteration count.
 The automatic degree calculation system has less issues with grouped operations, especially if considering division or multiplication in the equation.
-This calculation can be manually overriden after initializing the fractal generator with <pre>setDegree(double)</pre> of the <pre>ComplexFractalGenerator</pre> object in the <pre>Test</pre> class. 
+
+This calculation can be manually overriden after initializing the fractal generator with `setDegree(double)` of the `ComplexFractalGenerator` object in the `Test` class. 
 This could be made more accesible once a GUI is made. 
 Specifying a degree value in the configuration file will also override the calculation of the degree, which can be a complex value. 
 Indexing of colours can be linear or logarithmic. Colors can be interpolated directly or via their R, G and B components.
