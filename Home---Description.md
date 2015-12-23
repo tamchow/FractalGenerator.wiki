@@ -5,17 +5,17 @@ that implements display of custom functions,
 with constant declaration processing, in Mandelbrot, Newton and Julia modes, and an experimental IFS render system.
 
 There are also Buddhabrot techniques ( naive algorithm ) for each of the above.<br>
-There are 19 different colouring schemes, 10 have linear interpolation, 4 have Catmull-Rom Spline interpolation and 2 which directly render in grayscale for emphasis on inner regions. The final is distance estimation based black-and-white coloring, which is slow and has the same limitations as Newton mode as it uses the same mathematics (symbolic differentiation) backend.
+There are 21 different colouring schemes, 10 have linear interpolation, 5 have Catmull-Rom Spline interpolation and 2 which directly render in grayscale for emphasis on inner regions. The final is distance estimation based grayscale or palette coloring, which is slow and has the same limitations as Newton mode as it uses the same mathematics (symbolic differentiation) backend.
 
 Degrees of functions are auto-calculated for use in calculating the renormalized iteration count.
 The automatic degree calculation system has less issues with grouped operations, especially if considering division or multiplication in the equation.
 
 This calculation can be manually overriden after initializing the fractal generator with `setDegree(double)` of the `ComplexFractalGenerator` object in the `Test` class. 
-This could be made more accesible once a GUI is made. 
+This could be made more accessible once a GUI is made. 
 Specifying a degree value in the configuration file will also override the calculation of the degree, which can be a complex value. 
 Indexing of colours can be linear or logarithmic. Colors can be interpolated directly or via their R, G and B components.
 
-The spline-interpolant methods are the standard ones of Triangle Area Inequality, Curvature Average and Stripe Average, as well as Histogram coloring, by default.
+The spline-interpolant methods are the standard ones of Triangle Area Inequality, Curvature Average and Stripe Average, as well as Histogram coloring and color distance estimation, by default.
 
 The linear interpolant methods have the 3 Newton fractal coloring modes, and the division and multiplication direct and normalized coloring modes, and linear versions of the spline-interpolant methods.. Distance estimation is also an option.
     <br>
@@ -40,13 +40,7 @@ The linear interpolant methods have the 3 Newton fractal coloring modes, and the
     <li>Randomized palette mode by fractional iteration count (interpolation available)</li>
     </ol>
     <br>
-The final is distance estimation based black-and-white coloring, which is slow and has the same limitations as Newton mode as it uses the same mathematics (symbolic differentiation) backend.
-
-Degrees of functions are auto-calculated for use in calculating the renormalized iteration count.
-The automatic degree calculation system has some issues with nested powers,
-especially if considering division or multiplication in-system.
-This calculation can be manually overriden after initializing the fractal generator with `setDegree(double)` of the `FractalGenerator` object in the `Main` class.
-This could be made more accesible if a GUI is made.
+The final is distance estimation based grayscale or palette coloring, which is slow and has the same limitations as Newton mode as it uses the same mathematics (symbolic differentiation) backend.
     <br>
     Support for IFS Affine Transform fractals such as the fern is in place.
 
@@ -63,9 +57,9 @@ This could be made more accesible if a GUI is made.
     Also, these modes support Catmull-Rom Spline interpolation.
 
     Distance Estimation has been included, but as it involves differentiation and so uses the same backend as Newton Fractals, it is subject to
-    the same constraints on polynomials and style of input. This method produces black and white images by design.
+    the same constraints on polynomials and style of input. This method produces grayscale or palette-based color images by design.
 
-    These coloring methods will affect only the palette-based methods of colouring.
+    These coloring methods will affect only the palette-based methods of coloring.
 </p>
 
 <p>
