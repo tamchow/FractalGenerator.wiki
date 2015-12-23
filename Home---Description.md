@@ -32,7 +32,7 @@ The linear interpolant methods have the 3 Newton fractal coloring modes, and the
     Colors currently available are based on:
     <ol>
     <li>Simple mode: iteration count is used as a direct index into the palette (interpolation available as SIMPLE_SMOOTH</li>
-    <li>Division of 0xffffff by integer or fractional iteration count (interpolation available)</li>
+    <li>Division of `0xffffff` by integer or fractional iteration count (interpolation available)</li>
     <li>Bit-shift mode with results similar to division by integer or fractional iteration count (interpolation available)</li>
     <li>High contrast Grayscale mode</li>
     <li>Low Contrast Grayscale Mode</li>
@@ -67,9 +67,9 @@ The final is distance estimation based grayscale or palette coloring, which is s
     The fractal generator has the basic framework for being extensible and being multithreaded,
     but it is currently single-threaded since multithreaded generation has some issues which need to be fleshed out.
     <br>
-    Also,there is full support for zoom, but renders after zoom are slow for higher base precision values. As a thumb rule, for quadrupling total resolution, double base precision for best results. Also, total scaling beyond 10<sup>4</sup> might not produce very detailed output, but then I haven't done very extensive tests.
+    Also,there is full support for zoom, but renders after zoom are slow for higher base precision values. As a thumb rule, for quadrupling total resolution, double base precision for best results.
     <br>
-    Default debug and progress is output to console, and the final image(s) are saved serially as Fractal_<no.>.jpg as specified in the CMD arguments to the program.
+    Default debug and progress is output to console, and the final image(s) are saved serially as `Fractal_[no.].jpg` as specified in the CMD arguments to the program.
 </p>
 
 <p>
