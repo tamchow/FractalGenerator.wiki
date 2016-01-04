@@ -27,13 +27,13 @@ The linear interpolant methods have the 3 Newton fractal coloring modes, and the
     <br>
     Newton fractal generator can handle simple polynomials with complex coefficients and exponents, but uses a different input format:
 
-    {coefficient:variable:exponent};+;{coefficient:variable:exponent};-;{coefficient:variable:exponent},etc.
+    `{coefficient:variable:exponent};+;{coefficient:variable:exponent};-;{coefficient:variable:exponent}`,etc.
 
-It can also handle simple transcendental functions like log,exp,sin,sinh,so,cosh.
+It can also handle simple transcendental functions like: log,exp,sin,sinh,cos,cosh.
     
     This is the input format:
     
-    [polynomial];[function];[polynomial];[constant]
+    `[polynomial];[function];[polynomial];[constant]`
     
     The 1<sup>st</sup> polynomial is the coefficient,the 2<sup>nd</sup> is the function argument.
     The constant is optional. Replace the terms in the square bracket with applicable terms, e.g.
