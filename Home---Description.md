@@ -2,7 +2,7 @@
 <head>
 A <b>Java</b> fractal generator (currently UI-silent, with configuration through a file),
 that implements display of custom functions,
-with constant declaration processing, in Mandelbrot, Newton and Julia modes, and an experimental IFS render system.
+with constant declaration processing, in Mandelbrot, Newton, Nova (both Mandelbrot and Julia variants), Secant and Julia modes, and an experimental IFS render system.
 
 There are also Buddhabrot techniques ( naive algorithm ) for each of the above.<br>
 There are 21 different colouring schemes, 10 have linear interpolation, 5 have Catmull-Rom Spline interpolation and 2 which directly render in grayscale for emphasis on inner regions. The final is distance estimation based grayscale or palette coloring, which is slow and has the same limitations as Newton mode as it uses the same mathematics (symbolic differentiation) backend.
@@ -23,7 +23,7 @@ The linear interpolant methods have the 3 Newton fractal coloring modes, and the
 </head>
 <body>
 <p>
-    Supported modes: Julia, Mandelbrot, Newton, with Buddhabrot technique variations available for each.
+    Supported modes: Julia, Mandelbrot, Newton, Nova (both Mandelbrot and Julia variants) and Secant, with Buddhabrot technique variations available for each.
     <br>
     Newton fractal generator can handle simple polynomials with complex coefficients and exponents, but uses a different input format:
 
@@ -33,7 +33,7 @@ It can also handle simple transcendental functions like: log,exp,sin,sinh,cos,co
     
     This is the input format:
     
-    `[polynomial];[function];[polynomial];[constant]`
+    `[polynomial];[function];[polynomial];[constant]|+|[polynomial];[function];[polynomial];[constant]`...
     
     The 1<sup>st</sup> polynomial is the coefficient,the 2<sup>nd</sup> is the function argument.
     The constant is optional. Replace the terms in the square bracket with applicable terms, e.g.
