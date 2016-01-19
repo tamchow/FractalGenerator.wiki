@@ -81,8 +81,9 @@ The final is distance estimation based grayscale or palette coloring, which is s
 
 <p>
     NOTES:
-    The fractal generator has the basic framework for being extensible and being multithreaded,
-    but it is currently single-threaded since multithreaded generation has some issues which need to be fleshed out.
+    The fractal generator has the basic framework for being extensible and being multithreaded.
+
+Multithreading works, but it is extremely resource intensive, requiring about a 20x increase in memory requirements for about a 10x speedup during generation (12 threads). Also, there might be OOM errors in very intensive cases. I still encourage people to use multithreading, with up to 14 threads (7*2). Also,there is full support for zoom, but renders after zoom are slow for higher base precision values. As a thumb rule, for quadrupling total resolution, double base precision for best results.
     <br>
     Also,there is full support for zoom, but renders after zoom are slow for higher base precision values. As a thumb rule, for quadrupling total resolution, double base precision for best results.
     <br>
@@ -105,7 +106,7 @@ Image and Fractal display configuration files are a stickler for format, but do 
 </p>
 
 <p>
-    I did not have time to put in documenting comments. I'll start putting them in and updating files as they get ready.
+    I do not have time to put in documenting comments. I'll put them in and update files as and when I get time to do so.
 </p>
 </body>
 </html>
