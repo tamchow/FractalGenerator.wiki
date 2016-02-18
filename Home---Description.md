@@ -18,9 +18,9 @@ Indexing of colours can be linear or logarithmic. Colors can be interpolated dir
 
 The spline-interpolant methods are the standard ones of Triangle Area Inequality, Curvature Average and Stripe Average, as well as Histogram coloring (by extension Rank-Order mapping) and Color Distance Estimation,Orbit and Line Traps and Gaussian Distance and Epsilon Cross, by default.
 
-    The linear interpolant methods have the 3 Newton fractal coloring modes, and the division and multiplication direct and normalized coloring modes, and linear versions of the spline-interpolant methods,excepting distance estimation and traps.
+The linear interpolant methods have the 3 Newton fractal coloring modes, and the division and multiplication direct and normalized coloring modes, and linear versions of the spline-interpolant methods,excepting distance estimation and traps.
     <br>
-    Resolution of the fractal is preferred to be in 2m+1x2n+1 format for proper symmetry.
+Resolution of the fractal is preferred to be in 2m+1x2n+1 format for proper symmetry.
 </head>
 <body>
 <p>
