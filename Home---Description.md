@@ -5,7 +5,7 @@ that implements display of custom functions,
 with constant declaration processing, in Mandelbrot, Newton, Nova (both Mandelbrot and Julia variants), Secant and Julia modes, and an experimental IFS render system.
 
 There are also Buddhabrot techniques ( naive algorithm ) for each of the above.<br>
-There are 32 different colouring schemes, 14 have linear interpolation, 16 have Catmull-Rom Spline interpolation and 2 which directly render in grayscale for emphasis on inner regions. The final is distance estimation based grayscale or palette coloring, which is slow and has the same limitations as Newton mode as it uses the same mathematics (symbolic differentiation) backend.
+There are 36 different colouring schemes, 15 have linear interpolation, 17 have Catmull-Rom Spline interpolation and 2 which directly render in grayscale for emphasis on inner regions. The final is distance estimation based grayscale or palette coloring, which is slow and has the same limitations as Newton mode as it uses the same mathematics (symbolic differentiation) backend.
 
 Degrees of functions are auto-calculated for use in calculating the renormalized iteration count.
 The automatic degree calculation system has less issues with grouped operations, especially if considering division or multiplication in the equation.
@@ -16,7 +16,7 @@ Specifying a degree value in the configuration file will also override the calcu
 
 Indexing of colours can be linear or logarithmic. Colors can be interpolated directly or via their R, G and B components.
 
-The spline-interpolant methods are the standard ones of Triangle Area Inequality, Curvature Average and Stripe Average, as well as Histogram coloring and Color Distance Estimation,Orbit and Line Traps and Gaussian Distance and Epsilon Cross, by default.
+The spline-interpolant methods are the standard ones of Triangle Area Inequality, Curvature Average and Stripe Average, as well as Histogram coloring (by extension Rank-Order mapping) and Color Distance Estimation,Orbit and Line Traps and Gaussian Distance and Epsilon Cross, by default.
 
     The linear interpolant methods have the 3 Newton fractal coloring modes, and the division and multiplication direct and normalized coloring modes, and linear versions of the spline-interpolant methods,excepting distance estimation and traps.
     <br>
@@ -52,26 +52,27 @@ It can also handle simple transcendental functions like: log,exp,sin,sinh,cos,co
     <li>Full custom or base-step, or linear-interpolated control points gradient palette mode by fractional iteration count (interpolation available)</li>
     <li>Randomized palette mode by fractional iteration count (interpolation available)</li>
 <li>Newton Mode - maximum modulus (linear or spline) or root reached</li>
+<li>Domain coloring- standard or faux on basis of lightness parameter</li>
+    <li>Histogram Coloring or Rank-Order color mapping (linear and spline interpolation available)</li>
     </ol>
     <br>
 The final is distance estimation based grayscale or palette coloring, which is slow and has the same limitations as Newton mode as it uses the same mathematics (symbolic differentiation) backend.
     <br>
     Support for IFS Affine Transform fractals such as the fern is in place.
 
-    Multithreading -- A class enabling multithreaded fractal generation has been included, but there is no output.
-    Will have to be debugged.
+    Multithreading -- Available for complex number fractals! Use is encouraged, but memory requirements are a bit high.
+    Not available for IFS fractals (seems counterintuitive).
 
     More standard coloring methods are there, such as:
     <ol>
     <li>Triangle Area Inequality</li>
-    <li>Curvature Average</li>
-    <li>Stripe Average</li>
-     <li>Orbit and line traps (min.,max.,average)</li>
-    <li>Histogram</li>
+        <li>Curvature Average</li>
+        <li>Stripe Average</li>
+        <li>Orbit and line traps (min.,max.,average)</li>
         <li>Gaussian Distance</li>
         <li>Epsilon Cross Distance</li>
     </ol>
-    Also, these modes support Catmull-Rom Spline interpolation.
+    Also, these modes support Catmull-Rom Spline and linear interpolation.
 
     Distance Estimation has been included, but as it involves differentiation and so uses the same backend as Newton Fractals, it is subject to
     the same constraints on polynomials and style of input. This method produces grayscale or palette-based color images by design.
@@ -87,7 +88,7 @@ Multithreading works, but it is extremely resource intensive, requiring about a 
     <br>
     Also,there is full support for zoom, but renders after zoom are slow for higher base precision values. As a thumb rule, for quadrupling total resolution, double base precision for best results.
     <br>
-    Default debug and progress is output to console, and the final image(s) are saved serially as `Fractal_[no.].jpg` as specified in the CMD arguments to the program.
+    Default debug and progress is output to console, and the final image(s) are saved serially as `Fractal_[no.].png` as specified in the CMD arguments to the program.
 </p>
 
 <p>
@@ -100,6 +101,7 @@ Multithreading works, but it is extremely resource intensive, requiring about a 
 
     <ol>
     <li>Through a configuration file, whose path has to be specified as an argument while running the application</li>
+<li>Or use the pre-configured test shell script</li>
     </ol>
 
 Image and Fractal display configuration files are a stickler for format, but do support inline comments with "#", as in .ini files.
