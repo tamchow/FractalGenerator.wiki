@@ -19,21 +19,15 @@
     or palette coloring, which is slow and has the same limitations as Newton/Nova mode as it uses the same mathematics
     (symbolic differentiation) backend.
     <br>
-    There's also an ASCII art output type, for, you know,
-<pre>ComplexFractalGenerator</pre>
-s.
+    There's also an ASCII art output type, for, you know, `ComplexFractalGenerator` objects.
 <br>
 Degrees of functions are auto-calculated for use in calculating the renormalized iteration count.
 The automatic degree calculation system has less issues with grouped operations, especially if considering division
 or multiplication in the equation.
-This calculation can be manually overriden after initializing the fractal generator with
-<pre>setDegree(double)</pre>
-of the
-<pre>ComplexFractalGenerator</pre>
-object in the
-<pre>Test</pre>
-class.
+This calculation can be manually overriden after initializing the fractal generator with `setDegree(double)` of the `ComplexFractalGenerator` object in the `Test` class.
+<br>
 This could be made more accessible once a GUI is made.
+<br>
 Specifying a degree value in the configuration file will also override the calculation of the degree, which can be a
 complex value.
 <br>
@@ -147,15 +141,13 @@ These coloring methods will affect only the palette-based methods of colouring.
 <br>
 <p>
     Default debug and progress is output to console, and the final image(s) are saved serially as
-<pre>Fractal_[no.].png</pre>
+`Fractal_<i>no.</i>.png`
 (except for animated IFS and/or L-System fractals, which are output frame-by-frame into a folder) in the output
 directory specified in the CMD arguments to the program.
 </p>
 <br>
 <p>
-    There is also an included image viewer, which can also display fractal images. Enable it with the
-<pre>-v</pre>
-command-line switch.
+    There is also an included image viewer, which can also generate and display standard complex number fractals. Enable it with the `-v` command-line switch.
 <br>
 There is support for elementary image transitions from top, bottom, left and right in the viewer, again configurable.
 <br>
